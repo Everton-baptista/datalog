@@ -43,7 +43,7 @@ Changelog = "https://github.com/Everton-baptista/datalog/blob/main/CHANGELOG.md"
 sso = ["PyJWT[crypto]==2.15.1"]
 browser = ["playwright==1.61.0"]
 collector = ["PyYAML==6.0.3", "prometheus-client==0.24.1"]
-lineage = ["sqlglot==30.21.0"]
+lineage = ["sqlglot==30.35.0"]
 warehouses = [
   "snowflake-connector-python==5.2.0",
   "google-cloud-bigquery==3.47.0",
