@@ -47,7 +47,7 @@ lineage = ["sqlglot==30.21.0"]
 warehouses = [
   "snowflake-connector-python==5.2.0",
   "google-cloud-bigquery==3.47.0",
-  "databricks-sql-connector==4.9.0",
+  "databricks-sql-connector==4.10.0",
 ]
 ai = [
   "anthropic==0.84.0",
